@@ -18,11 +18,13 @@ h1 {
   text-align: center;
   color: #222;
   margin-bottom: 30px;
+  font-size: 2rem;
+  line-height: 1.2;
 }
 
 h2 {
-  color: #444;
   margin-bottom: 15px;
+  line-height: 1.3;
 }
 
 form {
